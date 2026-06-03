@@ -1,0 +1,4 @@
+# Add tickers here, one per line. Example:
+# AAPL
+# MSFT
+# GOOGL
